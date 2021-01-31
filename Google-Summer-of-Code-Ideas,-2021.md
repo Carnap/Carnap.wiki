@@ -14,9 +14,11 @@ Projects under this heading would be especially fun for students who have some i
 
 (for example the calculus of constructions)
 
-### 4. Create an interface and some languages for learning about programming langauge semantics in Carnap
+### 4. Create an interface and some languages for learning about programming language semantics in Carnap
 
 ### 5. Create a "proof-linter" than warns about common pitfalls in proofs, and offers suggestions for avoiding them
+
+Picking up on research described here: http://www.cs.cmu.edu/~cogito/cptproject.html#pubs
 
 ### 6. Implement one or more interesting theorem provers
 
@@ -24,11 +26,15 @@ Projects under this heading would be especially fun for students who have some i
 
 Projects under this heading would be especially fun for students who want to think about the nitty-gritty details of implementing an awesome web application using Yesod and GHCJS
 
-### 1. Create a unit testing suite for carnap
+### 1. Create a unit testing suite for Carnap
+
+### 2. Create a pandoc-markdown-editor Yesod subsite
+
+Analogous to http://markup.rocks/
 
 ## For Designers
 
-Projects under this heading would be especially fun for students with an interest in frontend web technologies, like JavaScript and CSS, who want to create compelling interactive visual representations of beautiful ideas.
+Projects under this heading would be especially fun for students who have an interest in frontend web technologies, like JavaScript and CSS, and who want to create compelling interactive visual representations of beautiful ideas.
 
 ### 1. Webcomponents for Semantics
 
@@ -42,11 +48,11 @@ Projects under this heading are low-overhead and high-impact. They won't require
 
 ### 1. Internationalization
 
-Carnap is currently English only, in spite of having users in non-English-speaking parts of the world. One big enhancement that would be relatively straightforward to make would be if both the Carnap server and the carnap clientside application were to detect the users language preferences and defer to those whenever possible.
+Carnap is currently English only, in spite of having users in non-English-speaking parts of the world. One big enhancement that would be relatively straightforward to make would be if both the Carnap server and the carnap client-side application were to detect the users language preferences and defer to those whenever possible.
 
 *Expected Outcomes*: A mechanism for detecting the user's language preferences on client and server. Support for one or more non-English languages, with a design that makes adding additional languages only as hard as providing translations for the relevant messages.
 
-*Skills required/preferred*: beginnner JavaScript, beginner Haskell, web standards.
+*Skills required/preferred*: beginner JavaScript, beginner Haskell, web standards.
 
 *Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
 
