@@ -1,4 +1,4 @@
-Here are some ideas for student projects during GSoC 2021. Ideas should be estimated to take about 175 hours to finish.
+Here are some ideas for student projects during GSoC 2021. Ideas should be estimated to take about 175 hours of work to finish.
 
 ## For Theoreticians
 
