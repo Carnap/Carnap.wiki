@@ -1,4 +1,4 @@
-Here are some ideas for student projects during GSoC 2021.
+Here are some ideas for student projects during GSoC 2021. Ideas should be estimated to take about 175 hours to finish.
 
 ## For Theoreticians
 
@@ -55,5 +55,7 @@ Carnap is currently English only, in spite of having users in non-English-speaki
 *Skills required/preferred*: beginner JavaScript, beginner Haskell, web standards.
 
 *Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+
+*Difficulty*: Easy
 
 ### 2. A command-line tool for Carnap
