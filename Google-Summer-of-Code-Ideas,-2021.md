@@ -4,13 +4,35 @@ Here are some ideas for student projects during GSoC 2021.
 
 Projects under this heading would be especially fun for students who have some interest in abstract theory, either in logic or in theoretical computer science
 
+### 1. Design and create an environment for larger-scale proof development in Carnap
+
+### 2. Add support for the Lambda Calculus in Carnap
+
+### 3. Implement one or more systems for deriving typing judgements
+
+### 4. Create an interface and some languages for learning about programming langauge semantics in Carnap
+
+### 5. Create a "proof-linter" than warns about common pitfalls in proofs, and offers suggestions for avoiding them
+
+### 6. Implement one or more interesting theorem provers
+
+(for example the calculus of constructions)
+
 ## For Engineers
 
 Projects under this heading would be especially fun for students who want to think about the nitty-gritty details of implementing an awesome web application using Yesod and GHCJS
 
+### 1. Create a unit testing suite for carnap
+
 ## For Designers
 
 Projects under this heading would be especially fun for students with an interest in frontend web technologies, like JavaScript and CSS, who want to create compelling interactive visual representations of beautiful ideas.
+
+### 1. Webcomponents for Semantics
+
+(Tarski's world, Kripke Frames, etc)
+
+### 2. Migrate Carnap's existing exercise widgets to webcomponents
 
 ## For Learners
 
@@ -25,3 +47,5 @@ Carnap is currently English only, in spite of having users in non-English-speaki
 *Skills required/preferred*: beginnner JavaScript, beginner Haskell, web standards.
 
 *Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+
+### 2. A command-line tool for carnap
