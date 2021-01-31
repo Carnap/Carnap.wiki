@@ -8,15 +8,17 @@ Projects under this heading would be especially fun for students who have some i
 
 ### 2. Add support for the Lambda Calculus in Carnap
 
+(Equational theory, "programming" exercises asking for lambda expressions with certain reduction properties)
+
 ### 3. Implement one or more systems for deriving typing judgements
+
+(for example the calculus of constructions)
 
 ### 4. Create an interface and some languages for learning about programming langauge semantics in Carnap
 
 ### 5. Create a "proof-linter" than warns about common pitfalls in proofs, and offers suggestions for avoiding them
 
 ### 6. Implement one or more interesting theorem provers
-
-(for example the calculus of constructions)
 
 ## For Engineers
 
@@ -48,4 +50,4 @@ Carnap is currently English only, in spite of having users in non-English-speaki
 
 *Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
 
-### 2. A command-line tool for carnap
+### 2. A command-line tool for Carnap
