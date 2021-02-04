@@ -4,11 +4,27 @@ Here are some ideas for student projects during GSoC 2021. Ideas should be estim
 
 Projects under this heading would be especially fun for students who have some interest in abstract theory, either in logic or in theoretical computer science
 
-### A.1. Design and create an environment for larger-scale proof development in Carnap
+### A.1. Design and create an environment for larger-scale proof development
 
-### A.2. Add support for the Lambda Calculus in Carnap
+Carnap supports formal set theory and arithmetic. These languages could be used for larger-scale proof development, for example in an "introduction to proof" class for mathematics students that could follow an introductory logic course taught using Carnap. However, Carnap's current focus is on smaller proofs, and so Carnap doesn't yet support lemmas, tactics or any of the niceities that would make it practical to give formal proofs of interesting mathematical facts.
 
-(Equational theory, "programming" exercises asking for lambda expressions with certain reduction properties)
+*Expected Outcomes*: An ergonomic environment (text-based or graphical) for developing large-scale proofs in the browser using Carnap. If text-based, this could dovetail nicely with project D.2 below.
+
+*Skills required/preferred*: Intermediate Haskell, Formal Logic
+
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+
+*Difficulty*: Medium
+
+### A.2. Add support for the Lambda Calculus
+
+The Lambda Calculus is an important formal language for logic that Carnap does not yet support. This project would aim to 1. add the untyped lambda calculus to Carnap's list of supported languages 2. develop some interesting exercises in which students can interact with the lambda calculus. Ideas for (2) include implementing one or more equational theories in the untyped lambda calculus, and developing an "λ-programming" environment where students can enter lambda terms and either observe their behavior under different reduction strategies, or be challenged to produce a given behavior. This would enrich Carnap's support for the Open Logic Project.
+
+*Expected Outcomes*: Adding an untyped lambda calculus to Carnap's supported languages. Create one or more interesting exercises types for introducing students to the lambda calculus. Stretch goal: simple type theory!
+
+*Skills required/preferred*: Intermediate Haskell, some exposure to the Lambda Calculus
+
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
 
 ### A.3. Implement one or more systems for deriving typing judgements
 
