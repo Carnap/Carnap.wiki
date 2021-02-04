@@ -18,7 +18,7 @@ Carnap supports formal set theory and arithmetic. These languages could be used 
 
 ### A.2. Add support for the Lambda Calculus
 
-The Lambda Calculus is an important formal language (for logic and CS) that Carnap does not yet support. This project would aim to 1. add the untyped lambda calculus to Carnap's list of supported languages 2. develop some interesting exercises in which students can interact with the lambda calculus. Ideas for (2) include implementing one or more equational theories in the untyped lambda calculus, and developing an "λ-programming" environment where students can enter lambda terms and either observe their behavior under different reduction strategies, or be challenged to produce a given behavior. This would enrich Carnap's support for the Open Logic Project.
+The Lambda Calculus is an important formal language (for logic and CS) that Carnap does not yet support. This project would aim to 1. add the untyped lambda calculus to Carnap's list of supported languages 2. develop some interesting exercises in which students can interact with the lambda calculus. Ideas for (2) include implementing one or more equational theories in the untyped lambda calculus, and developing an "λ-programming" environment where students can enter lambda terms and either observe their behavior under different reduction strategies, or be challenged to produce a given behavior. This would enrich Carnap's support for the [Open Logic Project](https://openlogicproject.org/).
 
 *Expected Outcomes*: Adding an untyped lambda calculus to Carnap's supported languages. Create one or more interesting exercises types for introducing students to the lambda calculus.
 
@@ -28,7 +28,13 @@ The Lambda Calculus is an important formal language (for logic and CS) that Carn
 
 ### A.3. Implement one or more systems for deriving typing judgements
 
-(for example the calculus of constructions)
+Carnap does not yet have support for any formal systems that can be used to derive typing judgements, of the form "this term has this type in this context". But formal systems of this kind are important in computer science and the foundations of mathematics, and are used in many contemporary proof assistants (e.g. Coq). Adding support for a system that can be used to derive typing judgements would make Carnap useful as a tool for introducing students to this aspect of type theory.
+
+*Expected Outcomes*: One or more languages for typing judgements. One or more deductive systems for deriving typing judgements.
+
+*Skills required/preferred*: Intermediate Haskell, some exposure to type theory.
+
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
 
 ### A.4. Create an interface and some languages for learning about programming language semantics in Carnap
 
