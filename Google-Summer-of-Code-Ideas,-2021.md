@@ -18,7 +18,7 @@ Carnap supports formal set theory and arithmetic. These languages could be used 
 
 ### A.2. Add support for the Lambda Calculus
 
-The Lambda Calculus is an important formal language for logic that Carnap does not yet support. This project would aim to 1. add the untyped lambda calculus to Carnap's list of supported languages 2. develop some interesting exercises in which students can interact with the lambda calculus. Ideas for (2) include implementing one or more equational theories in the untyped lambda calculus, and developing an "λ-programming" environment where students can enter lambda terms and either observe their behavior under different reduction strategies, or be challenged to produce a given behavior. This would enrich Carnap's support for the Open Logic Project.
+The Lambda Calculus is an important formal language (for logic and CS) that Carnap does not yet support. This project would aim to 1. add the untyped lambda calculus to Carnap's list of supported languages 2. develop some interesting exercises in which students can interact with the lambda calculus. Ideas for (2) include implementing one or more equational theories in the untyped lambda calculus, and developing an "λ-programming" environment where students can enter lambda terms and either observe their behavior under different reduction strategies, or be challenged to produce a given behavior. This would enrich Carnap's support for the Open Logic Project.
 
 *Expected Outcomes*: Adding an untyped lambda calculus to Carnap's supported languages. Create one or more interesting exercises types for introducing students to the lambda calculus.
 
