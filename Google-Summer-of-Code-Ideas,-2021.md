@@ -101,7 +101,6 @@ Carnap's user interface for constructing first-order models is fairly spartan (t
 
 *Difficulty*: Easy
 
-### C.2. Migrate Carnap's existing exercise widgets to webcomponents
 
 ## For Learners
 
@@ -130,3 +129,5 @@ Carnap's proofcheckers and other tools are used in the browser, but most of the 
 *Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
 
 *Difficulty*: Easy
+
+### D.3. Migrate Carnap's existing exercise widgets to webcomponents
