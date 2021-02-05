@@ -101,7 +101,6 @@ Carnap's user interface for constructing first-order models is fairly spartan (t
 
 *Difficulty*: Easy
 
-
 ## For Learners
 
 Projects under this heading are low-overhead and high-impact. They won't require a lot of preexisting expertise, but getting them done will be really helpful to the project. Projects under this heading are ideal for people who are new to programming in Haskell or new to programming in general, and who want to do something that makes a difference while they learn.
@@ -122,7 +121,7 @@ Carnap is currently English only, in spite of having users in non-English-speaki
 
 Carnap's proofcheckers and other tools are used in the browser, but most of the underlying functionality exposed there is actually part of the main Carnap library, and could also be compiled to run natively. This project would involve the creation of tool for checking proofs (and perhaps exposing other functionality available in the browser) using Carnap on the command line. This should incorporate both a "batch mode" (useful for unit tests) and an "interactive mode".
 
-*Expected Outcomes*: A command line tool for checking proofs with Carnap, with both a batch mode and an interactive mode. Bonus points if the interactive mode makes use of the Language Server Protocol.
+*Expected Outcomes*: A command line tool for checking proofs with Carnap, with both a batch mode and an interactive mode. Bonus points if the interactive mode makes use of the [Language Server Protocol](https://microsoft.github.io/language-server-protocol/).
 
 *Skills required/preferred*: Intermediate Haskell, (perhaps interest in LSP)
 
