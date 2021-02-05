@@ -24,6 +24,8 @@ The Lambda Calculus is an important formal language (for logic and CS) that Carn
 
 *Skills required/preferred*: Intermediate Haskell, some exposure to the Lambda Calculus
 
+*Difficulty*: Medium
+
 *Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
 
 ### A.3. Implement one or more systems for deriving typing judgements
@@ -36,13 +38,39 @@ Carnap does not yet have support for any formal systems that can be used to deri
 
 *Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
 
+*Difficulty*: Medium
+
 ### A.4. Create an interface and some languages for learning about programming language semantics in Carnap
+
+Carnap's semantics allow compound sentences to take semantic values that are data structures (e.g. Bool). But semantic values can also be inhabitants of other haskell types, including monadic types whose inhabitants are computations. So, it should be possible to use Carnap as a toolkit for creating languages with compositional semantics, whose semantic values are, for example, stateful computations in a `State` monad, or even computations with side-effects in the `IO` monad, somewhat in the spirit of denotational semantics.
+
+*Expected Outcomes*: A set of lexical components for building programming language prototypes compositionally. Interactive exercises for using some languages built in this way. A literate haskell program that serves as a tutorial for building programming languages in this way.
+
+*Skills required/preferred*: Intermediate Haskell, Programming Language Theory.
+
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+
+*Difficulty*: Hard
 
 ### A.5. Create a "proof-linter" than warns about common pitfalls in proofs, and offers suggestions for avoiding them
 
-Picking up on research described here: http://www.cs.cmu.edu/~cogito/cptproject.html#pubs
+Besides just coming up with correct proofs, students often have difficulty "finding the next step", or with spotting superficial errors in their own proofs. Carnap could use a facility that offers suggestions for how to proceed, and that warns about common pitfalls in proof development. Some academic work in this direction is [already](http://www.cs.cmu.edu/~cogito/cptproject.html#pubs) [available](https://scholar.google.com/scholar?cites=17723769861413793376&as_sdt=2005&sciodt=0,5&hl=en), so this project would involve engaging with research literature.
+
+*Skills required/preferred*: Intermediate Haskell, Formal Logic
+
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+
+*Difficulty*: Hard
 
 ### A.6. Implement one or more interesting theorem provers
+
+Carnap's first-order equivalence and implication checking right now is fairly ad-hoc. Althoguh it's adequate for allowing variant student translations, it is probably not adequate for use in a proof assistant. It would be a valuable contribution to implement one or more "professional grade" theorem-proving algorithms for use with Carnap's languages.
+
+*Skills required/preferred*: Intermediate Haskell, Automated Theorem Proving
+
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+
+*Difficulty*: Hard
 
 ## For Engineers
 
