@@ -81,3 +81,13 @@ Carnap is currently English only, in spite of having users in non-English-speaki
 *Difficulty*: Easy
 
 ### D.2. A command-line tool for Carnap
+
+Carnap's proofcheckers and other tools are used in the browser, but most of the underlying functionality exposed there is actually part of the main Carnap library, and could also be compiled to run natively. This project would involve the creation of tool for checking proofs (and perhaps exposing other functionality available in the browser) using Carnap on the command line. This should incorporate both a "batch mode" (useful for unit tests) and an "interactive mode".
+
+*Expected Outcomes*: A command line tool for checking proofs with Carnap, with both a batch mode and an interactive mode. Bonus points if the interactive mode makes use of the Language Server Protocol.
+
+*Skills required/preferred*: Intermediate Haskell, (perhaps interest in LSP)
+
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+
+*Difficulty*: Easy
