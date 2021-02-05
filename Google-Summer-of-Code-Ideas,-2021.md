@@ -88,7 +88,18 @@ Projects under this heading would be especially fun for students who have an int
 
 ### C.1. Webcomponents for Semantics
 
-(Tarski's world, Kripke Frames, etc)
+Carnap's user interface for constructing first-order models is fairly spartan (text input, no visual feedback). Other logic teaching software (notably [Tarski's World](https://en.wikipedia.org/wiki/Tarski%27s_World
+), see also [The Modal Logic Playground](http://rkirsling.github.io/modallogic/
+)) has successfully incorporated rich visualization into similar kinds of problems. Carnap could serve as the backend to rich logic visualizations on the web, handling the parsing of formal languages and the evaluation of formulas in models (or other structures) that the visualizations allow users to construct. If these visualizations were encapsulated as [webcomponents](https://developer.mozilla.org/en-US/docs/Web/Web_Components
+), they might also be usable for other purposes or in future software.
+
+*Expected Outcomes*: One or more webcomponents providing rich interactive visualizations of semantics for some of Carnap's languages (especially: first and second-order logic, modal logic, the language of set theory), and emitting data in a format that Carnap can the convert into a first-order model or other structure.
+
+*Skills required/preferred*: Intermediate JavaScript, a first class in formal logic, possibly WebGL or other web graphics skills.
+
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+
+*Difficulty*: Easy
 
 ### C.2. Migrate Carnap's existing exercise widgets to webcomponents
 
