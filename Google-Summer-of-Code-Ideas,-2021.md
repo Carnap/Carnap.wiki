@@ -12,7 +12,7 @@ Carnap supports formal set theory and arithmetic. These languages could be used 
 
 *Skills required/preferred*: Intermediate Haskell, Formal Logic
 
-*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr)), Jake Ehrlich ([@JakeEhrlich](https://github.com/JakeEhrlich))
 
 *Difficulty*: Medium
 
@@ -26,7 +26,7 @@ The Lambda Calculus is an important formal language (for logic and CS) that Carn
 
 *Difficulty*: Medium
 
-*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr)), Jake Ehrlich ([@JakeEhrlich](https://github.com/JakeEhrlich))
 
 ### A.3. Implement one or more systems for deriving typing judgements
 
@@ -36,7 +36,7 @@ Carnap does not yet have support for any formal systems that can be used to deri
 
 *Skills required/preferred*: Intermediate Haskell, some exposure to type theory.
 
-*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr)), Jake Ehrlich ([@JakeEhrlich](https://github.com/JakeEhrlich))
 
 *Difficulty*: Medium
 
@@ -48,7 +48,7 @@ Carnap's semantics allow compound sentences to take semantic values that are dat
 
 *Skills required/preferred*: Intermediate Haskell, Programming Language Theory.
 
-*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr)), Jake Ehrlich ([@JakeEhrlich](https://github.com/JakeEhrlich))
 
 *Difficulty*: Hard
 
@@ -68,7 +68,7 @@ Carnap's first-order equivalence and implication checking right now is fairly ad
 
 *Skills required/preferred*: Intermediate Haskell, Automated Theorem Proving
 
-*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr)), Jake Ehrlich ([@JakeEhrlich](https://github.com/JakeEhrlich))
 
 *Difficulty*: Hard
 
@@ -125,7 +125,7 @@ Carnap's proofcheckers and other tools are used in the browser, but most of the 
 
 *Skills required/preferred*: Intermediate Haskell, (perhaps interest in LSP)
 
-*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr)), Jake Ehrlich ([@JakeEhrlich](https://github.com/JakeEhrlich))
 
 *Difficulty*: Easy
 
