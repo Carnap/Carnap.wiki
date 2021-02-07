@@ -6,7 +6,7 @@ Projects under this heading would be especially fun for students who have some i
 
 ### A.1. Design and create an environment for larger-scale proof development
 
-Carnap supports formal set theory and arithmetic. These languages could be used for larger-scale proof development, for example in an "introduction to proof" class for mathematics students that could follow an introductory logic course taught using Carnap. However, Carnap's current focus is on smaller proofs, and so Carnap doesn't yet support lemmas, tactics or any of the niceities that would make it practical to give formal proofs of interesting mathematical facts.
+Carnap supports formal set theory and arithmetic. These languages could be used for larger-scale proof development, for example in an "introduction to proof" class for mathematics students that could follow an introductory logic course taught using Carnap. However, Carnap's current focus is on smaller proofs, and so Carnap doesn't yet support lemmas, programmable tactics, or any of the niceities that would make it practical to give formal proofs of interesting mathematical facts.
 
 *Expected Outcomes*: An ergonomic environment (text-based or graphical) for developing large-scale proofs in the browser using Carnap. If text-based, this could dovetail nicely with project D.2 below.
 
@@ -24,9 +24,9 @@ The Lambda Calculus is an important formal language (for logic and CS) that Carn
 
 *Skills required/preferred*: Intermediate Haskell, some exposure to the Lambda Calculus
 
-*Difficulty*: Medium
-
 *Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr)), Jake Ehrlich ([@JakeEhrlich](https://github.com/JakeEhrlich))
+
+*Difficulty*: Medium
 
 ### A.3. Implement one or more systems for deriving typing judgements
 
@@ -42,7 +42,7 @@ Carnap does not yet have support for any formal systems that can be used to deri
 
 ### A.4. Create an interface and some languages for learning about programming language semantics in Carnap
 
-Carnap's semantics allow compound sentences to take semantic values that are data structures (e.g. Bool). But semantic values can also be inhabitants of other haskell types, including monadic types whose inhabitants are computations. So, it should be possible to use Carnap as a toolkit for creating languages with compositional semantics, whose semantic values are, for example, stateful computations in a `State` monad, or even computations with side-effects in the `IO` monad, somewhat in the spirit of denotational semantics.
+Carnap's semantics allow compound sentences to take semantic values that are data structures (e.g. Bool). But semantic values can also be inhabitants of other Haskell types, including monadic types whose inhabitants are computations. So, it should be possible to use Carnap as a toolkit for creating languages with compositional semantics, whose semantic values are, for example, stateful computations in a `State` monad, or even computations with side-effects in the `IO` monad, somewhat in the spirit of denotational semantics.
 
 *Expected Outcomes*: A set of lexical components for building programming language prototypes compositionally. Interactive exercises for using some languages built in this way. A literate haskell program that serves as a tutorial for building programming languages in this way.
 
@@ -54,7 +54,9 @@ Carnap's semantics allow compound sentences to take semantic values that are dat
 
 ### A.5. Create a "proof-linter" than warns about common pitfalls in proofs, and offers suggestions for avoiding them
 
-Besides just coming up with correct proofs, students often have difficulty "finding the next step", or with spotting superficial errors in their own proofs. Carnap could use a facility that offers suggestions for how to proceed, and that warns about common pitfalls in proof development. Some academic work in this direction is [already](http://www.cs.cmu.edu/~cogito/cptproject.html#pubs) [available](https://scholar.google.com/scholar?cites=17723769861413793376&as_sdt=2005&sciodt=0,5&hl=en), so this project would involve engaging with research literature.
+Even after they've learned the rules for generating proofs, students often have difficulty "finding the next step", or with spotting superficial errors in their own proofs. Carnap could use a facility that offers suggestions for how to proceed, and that warns about common pitfalls in proof development. Some academic work in this direction is [already](http://www.cs.cmu.edu/~cogito/cptproject.html#pubs) [available](https://scholar.google.com/scholar?cites=17723769861413793376&as_sdt=2005&sciodt=0,5&hl=en), so this project would involve engaging with research literature.
+
+*Expected Outcomes*: A proof linter that consumes proofs and issues warnings and hints that would be helpful to students who are getting started with formal deduction.
 
 *Skills required/preferred*: Intermediate Haskell, Formal Logic
 
@@ -65,6 +67,11 @@ Besides just coming up with correct proofs, students often have difficulty "find
 ### A.6. Implement one or more interesting theorem provers
 
 Carnap's first-order equivalence and implication checking right now is fairly ad-hoc. Althoguh it's adequate for allowing variant student translations, it is probably not adequate for use in a proof assistant. It would be a valuable contribution to implement one or more "professional grade" theorem-proving algorithms for use with Carnap's languages.
+
+*Expected outcomes*: One or more interesting theorem proving algorithms, implemented:
+
+1. In pure Haskell (for GHCJS compilation)
+2. Abstractly in terms of typeclasses with instances for some of Carnap's first-order langauges.
 
 *Skills required/preferred*: Intermediate Haskell, Automated Theorem Proving
 
@@ -80,7 +87,17 @@ Projects under this heading would be especially fun for students who want to thi
 
 ### B.2. Create a pandoc-markdown-editor Yesod subsite
 
-Analogous to http://markup.rocks/
+New instructors using Carnap for the first time often find it challenging to get used to the markdown-based approach that Carnap uses for creating assignments. It would be a lot easier to make that leap if Carnap's web interface had a built-in pandoc markdown editor with live previews, similar to the editor available at [markup.rocks](http://markup.rocks/). And, it would be great if that editor was resuable---something that could be accomplished by leveraging [Yesod's subsite mechanism](https://www.yesodweb.com/book/creating-a-subsite).
+
+*Expected outcomes*: A Haskell package, available on Hackage, implementing a pandoc markdown editor subsite capable of generating live previews of Carnap assignments.
+
+*Skills required/preferred*: Intermediate Haskell
+
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+
+*Difficulty*: Medium
+
+### B.3. Improve Carnap's build system
 
 ## For Designers
 
@@ -88,9 +105,9 @@ Projects under this heading would be especially fun for students who have an int
 
 ### C.1. Webcomponents for Semantics
 
-Carnap's user interface for constructing first-order models is fairly spartan (text input, no visual feedback). Other logic teaching software (notably [Tarski's World](https://en.wikipedia.org/wiki/Tarski%27s_World
-), see also [The Modal Logic Playground](http://rkirsling.github.io/modallogic/
-)) has successfully incorporated rich visualization into similar kinds of problems. Carnap could serve as the backend to rich logic visualizations on the web, handling the parsing of formal languages and the evaluation of formulas in models (or other structures) that the visualizations allow users to construct. If these visualizations were encapsulated as [webcomponents](https://developer.mozilla.org/en-US/docs/Web/Web_Components
+Carnap's user interface for constructing first-order models is fairly spartan (text input, no visual feedback). Other pieces of logic teaching software (notably [Tarski's World](https://en.wikipedia.org/wiki/Tarski%27s_World
+), but see also [The Modal Logic Playground](http://rkirsling.github.io/modallogic/
+)) have successfully incorporated rich visualization into similar kinds of problems. Carnap could serve as the backend to rich logic visualizations on the web, handling the parsing of formal languages and the evaluation of formulas in models (or other structures) that the visualizations allow users to construct. If these visualizations were encapsulated as [webcomponents](https://developer.mozilla.org/en-US/docs/Web/Web_Components
 ), they might also be usable for other purposes or in future software.
 
 *Expected Outcomes*: One or more webcomponents providing rich interactive visualizations of semantics for some of Carnap's languages (especially: first and second-order logic, modal logic, the language of set theory), and emitting data in a format that Carnap can the convert into a first-order model or other structure.
