@@ -91,7 +91,7 @@ New instructors using Carnap for the first time often find it challenging to get
 
 *Expected outcomes*: A Haskell package, available on Hackage, implementing a pandoc markdown editor subsite capable of generating live previews of Carnap assignments.
 
-*Skills required/preferred*: Intermediate Haskell
+*Skills required/preferred*: Intermediate Haskell, Web development (HTML, CSS, JavaScript)
 
 *Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
 
