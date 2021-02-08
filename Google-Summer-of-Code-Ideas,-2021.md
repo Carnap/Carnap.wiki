@@ -95,19 +95,7 @@ Carnap is updated very regularly, and as a result suffers occasional breakage. T
 
 *Difficulty*: Easy
 
-### B.2. Create a pandoc-markdown-editor Yesod subsite
-
-New instructors using Carnap for the first time often find it challenging to get used to the markdown-based approach that Carnap uses for creating assignments. It would be a lot easier to make that leap if Carnap's web interface had a built-in pandoc markdown editor with live previews, similar to the editor available at [markup.rocks](http://markup.rocks/). And, it would be great if that editor was resuable---something that could be accomplished by leveraging [Yesod's subsite mechanism](https://www.yesodweb.com/book/creating-a-subsite).
-
-*Expected outcomes*: A Haskell package, available on Hackage, implementing a pandoc markdown editor subsite capable of generating live previews of Carnap assignments.
-
-*Skills required/preferred*: Intermediate Haskell, Web development (HTML, CSS, JavaScript)
-
-*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
-
-*Difficulty*: Medium
-
-### B.3. Improve Carnap's build system and deployment model
+### B.2. Improve Carnap's build system and deployment model
 
 There are a number of areas in which Carnap's nix-based build system could be improved. 
 
@@ -143,6 +131,18 @@ Carnap's user interface for constructing first-order models is fairly spartan (t
 *Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
 
 *Difficulty*: Easy
+
+### C.2. Create a pandoc-markdown-editor Yesod subsite
+
+New instructors using Carnap for the first time often find it challenging to get used to the markdown-based approach that Carnap uses for creating assignments. It would be a lot easier to make that leap if Carnap's web interface had a built-in pandoc markdown editor with live previews, similar to the editor available at [markup.rocks](http://markup.rocks/). And, it would be great if that editor was resuable---something that could be accomplished by leveraging [Yesod's subsite mechanism](https://www.yesodweb.com/book/creating-a-subsite).
+
+*Expected outcomes*: A Haskell package, available on Hackage, implementing a pandoc markdown editor subsite capable of generating live previews of Carnap assignments.
+
+*Skills required/preferred*: Intermediate Haskell, Web development (HTML, CSS, JavaScript), UX
+
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+
+*Difficulty*: Medium
 
 ## For Learners
 
