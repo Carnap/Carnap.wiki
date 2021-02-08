@@ -107,7 +107,23 @@ New instructors using Carnap for the first time often find it challenging to get
 
 *Difficulty*: Medium
 
-### B.3. Improve Carnap's build system
+### B.3. Improve Carnap's build system and deployment model
+
+There are a number of areas in which Carnap's nix-based build system could be improved. 
+
+1. Memory usage is excessive, often overloading Github's CI
+2. The JS produced by GHCJS is excessively large, and could be [minified or even incrementally linked](https://github.com/ghcjs/ghcjs/wiki/Deployment
+).
+3. We rely on an outdated ghcjs-dom, which is no longer present in Nix and creates headaches.
+4. It would be very nice to have a maximally streamlined deloyment flow (perhaps with [nixops](https://github.com/NixOS/nixops)?), in order to encourage folks to set up new carnap servers.
+
+*Expected Outcomes*: Improved memory usage during building, and reduced size of the GHCJS output. Ideally a compelling and user-friendly deployment model for individuals building their own carnap servers.
+
+*Skills required/preferred*: Intermediate Haskell, Haskell Tooling (GHCJS, Cabal), Nix.
+
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+
+*Difficulty*: Medium
 
 ## For Designers
 
