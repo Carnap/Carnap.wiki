@@ -97,13 +97,13 @@ Carnap is updated very regularly, and as a result suffers occasional breakage. T
 
 ### B.2. Improve Carnap's build system and deployment model
 
-There are a number of areas in which Carnap's nix-based build system could be improved. 
+There are a number of areas in which Carnap's Nix-based build system could be improved. 
 
 1. Memory usage is excessive, often overloading Github's CI
 2. The JS produced by GHCJS is excessively large, and could be [minified or even incrementally linked](https://github.com/ghcjs/ghcjs/wiki/Deployment
 ).
-3. We rely on an outdated ghcjs-dom, which is no longer present in Nix and creates headaches.
-4. It would be very nice to have a maximally streamlined deloyment flow, in order to encourage folks to set up new Carnap servers. A good place to start might be with the [UBC nixOps](https://github.com/ubc-carnap-team/carnap-nixops) configuration.
+3. We rely on an outdated GHCJS-dom, which is no longer present in Nix and creates headaches.
+4. It would be very nice to have a maximally streamlined deloyment flow, in order to encourage folks to set up new Carnap servers. A good place to start might be with the [UBC NixOps](https://github.com/ubc-carnap-team/carnap-nixops) configuration.
 
 *Expected Outcomes*: Improved memory usage during building, and reduced size of the GHCJS output. Ideally a compelling and user-friendly deployment model for individuals building their own carnap servers.
 
