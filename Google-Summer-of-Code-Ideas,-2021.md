@@ -91,7 +91,7 @@ Carnap is updated very regularly, and as a result suffers occasional breakage. T
 
 *Skills required/preferred*: Variable, but probably some experience with automation, web development and scripting, possibly intermediate Haskell.
 
-*Possible Mentors*: Graham Leach-Krouse
+*Possible Mentors*: Graham Leach-Krouse, Jade Fink ([@lf-](https://github.com/lf-))
 
 *Difficulty*: Easy
 
@@ -109,7 +109,7 @@ There are a number of areas in which Carnap's Nix-based build system could be im
 
 *Skills required/preferred*: Intermediate Haskell, Haskell Tooling (GHCJS, Cabal), Nix.
 
-*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr))
+*Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr)), Jade Fink ([@lf-](https://github.com/lf-))
 
 *Difficulty*: Medium
 
