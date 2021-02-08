@@ -85,6 +85,16 @@ Projects under this heading would be especially fun for students who want to thi
 
 ### B.1. Create a unit testing suite for Carnap
 
+Carnap is updated very regularly, and as a result suffers occasional breakage. This could be ameliorated with a unit testing suite, ideally one that both tests the core functionality of the libraries with an eye towards performance regressions, and also the various functions of the user interface (via something like [Selenium](https://www.selenium.dev/)). These tests should be maintainable and extensible. This project would dovetail well with project D.2 below.
+
+*Expected outcomes*: A maintainable and extensible unit testing suite that guards against performance regressions and breakage.
+
+*Skills required/preferred*: Variable, but probably some experience with automation, web development and scripting, possibly intermediate Haskell.
+
+*Possible Mentors*: Graham Leach-Krouse
+
+*Difficulty*: Easy
+
 ### B.2. Create a pandoc-markdown-editor Yesod subsite
 
 New instructors using Carnap for the first time often find it challenging to get used to the markdown-based approach that Carnap uses for creating assignments. It would be a lot easier to make that leap if Carnap's web interface had a built-in pandoc markdown editor with live previews, similar to the editor available at [markup.rocks](http://markup.rocks/). And, it would be great if that editor was resuable---something that could be accomplished by leveraging [Yesod's subsite mechanism](https://www.yesodweb.com/book/creating-a-subsite).
@@ -145,5 +155,3 @@ Carnap's proofcheckers and other tools are used in the browser, but most of the 
 *Possible Mentors*: Graham Leach-Krouse ([@gleachkr](http://github.com/gleachkr)), Jake Ehrlich ([@JakeEhrlich](https://github.com/JakeEhrlich))
 
 *Difficulty*: Easy
-
-### D.3. Migrate Carnap's existing exercise widgets to webcomponents
